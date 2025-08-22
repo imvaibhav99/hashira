@@ -3,7 +3,7 @@ const fs = require('fs');
 // Read file name from command line
 const fileName = process.argv[2];
 if (!fileName) {
-    console.error("Usage: node polynomial.js <input.json>");
+  console.error("Usage: node Hashira.js <input.json>");
     process.exit(1);
 }
 
